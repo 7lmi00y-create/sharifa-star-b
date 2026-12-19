@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+<title>عقد إهداء نجمة شريفة صالح الهاجري — بدر الشمري</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #070306;
+    --panel: rgba(21, 9, 16, 0.9);
+    --line: rgba(235, 198, 145, 0.24);
+    --ink: #f8f2f4;
+    --muted: #cbb7bd;
+    --gold: #e7c28d;
+    --crimson: #9e163b;
+    --rose: #e36a88;
+    --font-display: 'Aref Ruqaa', 'Cormorant Garamond', serif;
+    --font-body: 'IBM Plex Sans Arabic', sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    min-height: 100vh;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(182, 29, 70, 0.26), transparent 55%),
+      radial-gradient(circle at 14% 26%, rgba(110, 16, 42, 0.22), transparent 45%),
+      radial-gradient(circle at 88% 72%, rgba(231, 194, 141, 0.08), transparent 45%),
+      var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  .shell {
+    position: relative;
+    z-index: 2;
+    max-width: 1160px;
+    margin: 0 auto;
+    padding: 14px 14px 52px;
+  }
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-radius: 18px;
+    background: rgba(16, 7, 12, 0.9);
+    border: 1px solid var(--line);
+    backdrop-filter: blur(12px);
+    margin-bottom: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-display);
+    color: var(--gold);
+    font-size: 17px;
+  }
+  .nav-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .btn {
+    appearance: none;
+    border: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-family: inherit;
+    font-size: 12.5px;
+    cursor: pointer;
+    transition: transform 0.16s ease, background 0.2s ease, border-color 0.2s ease;
+    user-select: none;
+  }
+  .btn:hover { border-color: rgba(231, 194, 141, 0.6); transform: translateY(-1px); }
+  .btn:active { transform: scale(0.97); }
+  .btn.active, .btn-primary {
+    background: linear-gradient(135deg, #c21e4b, #6f0d29);
+    border-color: rgba(231, 194, 141, 0.6);
+    color: #fff;
+  }
+  .view { display: none; }
+  .view.active { display: block; animation: fadeIn 0.28s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: 22px 18px;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.52);
+  }
+  .silk-bow { display: block; margin: 0 auto 10px; filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.45)); }
+  .silk-bow--nav { width: 32px; height: 22px; margin: 0; }
+  .silk-bow--hero { width: clamp(112px, 26vw, 138px); height: auto; }
+  .silk-bow--cert { width: clamp(100px, 22vw, 122px); height: auto; }
+  .hero-head { text-align: center; max-width: 720px; margin: 0 auto 16px; }
+  .eyebrow { font-size: 12px; color: var(--gold); margin-bottom: 6px; letter-spacing: 0.3px; }
+  h1.title-ruqaa {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 4.8vw, 40px);
+    color: #fff5f7;
+    margin-bottom: 8px;
+  }
+  .subtitle { color: var(--muted); font-size: 13.8px; }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 10px;
+    margin: 18px 0;
+  }
+  .meta-box {
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(231, 194, 141, 0.18);
+    border-radius: 15px;
+    padding: 12px;
+  }
+  .meta-box span { display: block; font-size: 11px; color: var(--muted); }
+  .meta-box strong { font-size: 14px; color: var(--gold); }
+
+  .obs-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+  }
+  .obs-input {
+    flex: 1 1 220px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 8px 15px;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+  }
+  .obs-input:focus { border-color: var(--gold); }
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  .chip {
+    border: 1px solid rgba(231, 194, 141, 0.22);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--muted);
+    border-radius: 999px;
+    padding: 4px 11px;
+    font-size: 11.5px;
+    cursor: pointer;
+    transition: 0.18s ease;
+  }
+  .chip.active, .chip:hover {
+    color: #fff;
+    border-color: var(--rose);
+    background: rgba(194, 30, 75, 0.28);
+  }
+  .obs-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.85fr) minmax(290px, 1fr);
+    gap: 14px;
+    align-items: start;
+  }
+  @media (max-width: 900px) { .obs-layout { grid-template-columns: 1fr; } }
+
+  .stage-wrap {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: #040205;
+  }
+  canvas.galaxy-canvas {
+    width: 100%;
+    height: min(64vh, 560px);
+    min-height: 360px;
+    display: block;
+    cursor: grab;
+    touch-action: none;
+  }
+  canvas.galaxy-canvas.dragging { cursor: grabbing; }
+
+  .hud-controls {
+    position: absolute;
+    bottom: 12px;
+    inset-inline-start: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    z-index: 3;
+  }
+  .hud-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    border: 1px solid rgba(231, 194, 141, 0.35);
+    background: rgba(14, 6, 11, 0.84);
+    color: var(--gold);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    display: grid;
+    place-items: center;
+  }
+  .hud-btn.wide { width: auto; padding: 0 12px; font-size: 12px; }
+  .hud-badge {
+    position: absolute;
+    top: 12px;
+    inset-inline-end: 12px;
+    z-index: 3;
+    background: rgba(14, 6, 11, 0.82);
+    border: 1px solid rgba(231, 194, 141, 0.28);
+    color: var(--muted);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    backdrop-filter: blur(8px);
+    pointer-events: none;
+  }
+
+  .inspector {
+    background: rgba(12, 5, 10, 0.94);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 16px;
+  }
+  .star-preview-box {
+    position: relative;
+    width: 100%;
+    height: 168px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(231, 194, 141, 0.24);
+    margin-bottom: 12px;
+    background: #050207;
+  }
+  .star-preview-box canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+  .preview-tag {
+    position: absolute;
+    bottom: 8px;
+    inset-inline-start: 8px;
+    font-size: 10.5px;
+    color: var(--gold);
+    background: rgba(8, 3, 6, 0.78);
+    padding: 2px 8px;
+    border-radius: 999px;
+    border: 1px solid rgba(231, 194, 141, 0.25);
+  }
+  .inspector h2 { font-family: var(--font-display); color: var(--gold); font-size: 23px; line-height: 1.3; }
+  .inspector-sub { font-size: 12px; color: var(--rose); margin-bottom: 8px; }
+  .stat-list { list-style: none; margin-top: 10px; display: grid; gap: 6px; font-size: 12.5px; }
+  .stat-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    padding-bottom: 5px;
+  }
+  .stat-list span { color: var(--muted); }
+  .stat-list strong { color: var(--ink); text-align: end; }
+  .fact-box {
+    margin-top: 11px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    background: rgba(194, 30, 75, 0.12);
+    border: 1px solid rgba(231, 194, 141, 0.18);
+    font-size: 12px;
+    color: #f6dfe6;
+  }
+
+  .cert-wrap { text-align: center; }
+  .sig-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+    margin-top: 18px;
+  }
+  .sig-card {
+    background: rgba(10, 4, 8, 0.88);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 12px;
+    text-align: start;
+  }
+  .sig-card h3 { font-family: var(--font-display); color: var(--gold); font-size: 19px; margin-bottom: 8px; }
+  canvas.sig-pad {
+    width: 100%;
+    height: 150px;
+    display: block;
+    background: #12070d;
+    border: 1px dashed rgba(231, 194, 141, 0.35);
+    border-radius: 12px;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  .sig-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 8px; flex-wrap: wrap; }
+  .note-box {
+    width: 100%;
+    min-height: 86px;
+    margin-top: 14px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 10px 12px;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 13px;
+  }
+  .status-msg { font-size: 12px; color: var(--gold); min-height: 18px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="silk-bow" viewBox="0 0 180 110">
+      <linearGradient id="bowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#f0728f" />
+        <stop offset="45%" stop-color="#b81d46" />
+        <stop offset="100%" stop-color="#5d0820" />
+      </linearGradient>
+      <path d="M90 54 C62 20, 18 14, 12 46 C8 68, 44 82, 90 58 Z" fill="url(#bowGrad)" />
+      <path d="M90 54 C118 20, 162 14, 168 46 C172 68, 136 82, 90 58 Z" fill="url(#bowGrad)" />
+      <path d="M84 62 L52 103 L69 97 L78 106 L94 66 Z" fill="#8f1434" />
+      <path d="M96 62 L128 103 L111 97 L102 106 L86 66 Z" fill="#730d29" />
+      <rect x="78" y="42" width="24" height="28" rx="9" fill="#c9244f" />
+    </symbol>
+  </defs>
+</svg>
+
+<div class="shell">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="silk-bow silk-bow--nav"><use href="#silk-bow" /></svg>
+      <span id="brandTitle">نجمة شريفة</span>
+    </div>
+    <nav class="nav-group">
+      <button class="btn active" data-view="dedication" id="tabDedication">الإهداء</button>
+      <button class="btn" data-view="observatory" id="tabObservatory">المرصد</button>
+      <button class="btn" data-view="certificate" id="tabCertificate">الشهادة</button>
+      <button class="btn" id="langBtn" type="button">EN</button>
+    </nav>
+  </header>
+
+  <section class="view active" id="view-dedication">
+    <div class="panel hero-head">
+      <svg class="silk-bow silk-bow--hero"><use href="#silk-bow" /></svg>
+      <div class="eyebrow" id="eyebrowText">توثيق إهداء نجمي رسمي</div>
+      <h1 class="title-ruqaa" id="heroTitle">شريفة صالح الهاجري</h1>
+      <p class="subtitle" id="heroSubtitle">إهداء من بدر الشمري — نجمة الشعرى اليمانية (Sirius) ضمن مرصد تفاعلي متحرك يضم نجوماً حقيقية متباعدة وخلفية مجرية حية.</p>
+      <div class="meta-grid">
+        <div class="meta-box"><span id="lblGiver">المُهدي</span><strong>بدر الشمري</strong></div>
+        <div class="meta-box"><span id="lblRecipient">المُهدى إليها</span><strong>شريفة صالح الهاجري</strong></div>
+        <div class="meta-box"><span id="lblStar">النجمة المرجعية</span><strong>الشعرى اليمانية · Sirius</strong></div>
+        <div class="meta-box"><span id="lblCount">الكتالوج الفلكي</span><strong>24 Real Stars + 1,400 Field</strong></div>
+      </div>
+      <button class="btn btn-primary" id="goObservatoryBtn" type="button">افتح المرصد التفاعلي</button>
+    </div>
+  </section>
+
+  <section class="view" id="view-observatory">
+    <div class="panel">
+      <div class="obs-bar">
+        <input class="obs-input" id="starSearch" type="search" placeholder="ابحث عن نجمة (الشعرى، سهيل، منكب الجوزاء، النسر، Vega)..." />
+        <button class="btn" id="locateSiriusBtn" type="button">توجيه نحو الشعرى</button>
+        <button class="btn" id="toggleAnimBtn" type="button">إيقاف/تشغيل الحركة</button>
+        <button class="btn" id="resetViewBtn" type="button">إعادة الضبط</button>
+      </div>
+      <div class="chip-row" id="quickStars"></div>
+
+      <div class="obs-layout">
+        <div class="stage-wrap">
+          <div class="hud-badge" id="hudBadge">100% · اضغط على أي نجمة لعرض صورتها ومعلوماتها</div>
+          <canvas class="galaxy-canvas" id="galaxyCanvas"></canvas>
+          <div class="hud-controls">
+            <button class="hud-btn" id="zoomInBtn" type="button" title="تكبير">+</button>
+            <button class="hud-btn" id="zoomOutBtn" type="button" title="تصغير">−</button>
+            <button class="hud-btn wide" id="hudCenterBtn" type="button">الشعرى ★</button>
+          </div>
+        </div>
+
+        <aside class="inspector">
+          <div class="star-preview-box">
+            <canvas id="starPreviewCanvas" width="380" height="190"></canvas>
+            <div class="preview-tag" id="previewTag">محاكاة طيفية وبصرية</div>
+          </div>
+          <h2 id="inspName">الشعرى اليمانية</h2>
+          <div class="inspector-sub" id="inspSub">Sirius · α Canis Majoris</div>
+          <ul class="stat-list">
+            <li><span id="lblConst">الكوكبة</span><strong id="inspConst">الكلب الأكبر</strong></li>
+            <li><span id="lblDist">البعد</span><strong id="inspDist">8.60 سنة ضوئية</strong></li>
+            <li><span id="lblMag">القدر الظاهري</span><strong id="inspMag">-1.46</strong></li>
+            <li><span id="lblClass">الفئة الطيفية</span><strong id="inspClass">A1V / DA2</strong></li>
+            <li><span id="lblTemp">حرارة السطح</span><strong id="inspTemp">9,940 K</strong></li>
+            <li><span id="lblDed">التخصيص</span><strong id="inspDed">شريفة صالح الهاجري</strong></li>
+          </ul>
+          <p id="inspDesc" style="margin-top:11px;font-size:12.5px;color:var(--muted);"></p>
+          <div class="fact-box" id="inspFact"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-certificate">
+    <div class="panel cert-wrap">
+      <svg class="silk-bow silk-bow--cert"><use href="#silk-bow" /></svg>
+      <div class="eyebrow" id="certEyebrow">عقد إهداء نجمي رسمي داخل الموقع</div>
+      <h1 class="title-ruqaa" id="certTitle">شهادة إهداء نجمة الشعرى اليمانية</h1>
+      <p class="subtitle" id="certDesc">الطرف الأول: بدر الشمري — الطرف الثاني: شريفة صالح الهاجري. يُحفظ التوقيع محلياً على هذا المتصفح.</p>
+
+      <div class="sig-grid">
+        <div class="sig-card">
+          <h3 id="sig1Label">توقيع الطرف الأول — بدر الشمري</h3>
+          <canvas class="sig-pad" id="sigPad1" width="460" height="150"></canvas>
+          <div class="sig-actions">
+            <button class="btn" id="clearSig1" type="button">مسح</button>
+            <button class="btn btn-primary" id="saveSig1" type="button">حفظ التوقيع</button>
+          </div>
+        </div>
+        <div class="sig-card">
+          <h3 id="sig2Label">توقيع الطرف الثاني — شريفة صالح الهاجري</h3>
+          <canvas class="sig-pad" id="sigPad2" width="460" height="150"></canvas>
+          <div class="sig-actions">
+            <button class="btn" id="clearSig2" type="button">مسح</button>
+            <button class="btn btn-primary" id="saveSig2" type="button">حفظ التوقيع</button>
+          </div>
+        </div>
+      </div>
+
+      <textarea class="note-box" id="contractNote" placeholder="اكتب ملاحظة أو أمنية تُحفظ ضمن العقد في هذا المتصفح..."></textarea>
+      <div class="sig-actions" style="margin-top:10px;">
+        <button class="btn btn-primary" id="saveNoteBtn" type="button">حفظ الملاحظة</button>
+        <div class="status-msg" id="statusMsg"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function() {
+  const REAL_STARS = [
+    { id: "sirius", ar: "الشعرى اليمانية", en: "Sirius", constAr: "الكلب الأكبر", constEn: "Canis Major", dist: "8.60 ly", mag: "-1.46", cls: "A1V / DA2", temp: "9,940 K", x: 0, y: 0, r: 9.5, color: "#dcebff", spikes: 6, isTarget: true,
+      descAr: "ألمع نجمة في سماء الليل بعد الشمس، وهي نظام ثنائي يضم نجمة رئيسية بيضاء زرقاء وقزماً أبيض يُعرف بالشعرى ب.",
+      descEn: "Brightest star in Earth's night sky after the Sun; a binary system with an A-type main-sequence star and white dwarf companion.",
+      factAr: "معلومة واقعية: تبتعد عنا نحو 8.6 سنة ضوئية وتقترب من النظام الشمسي، وقد خُصصت إهداءً باسم شريفة صالح الهاجري.",
+      factEn: "Real fact: Located ~8.6 light-years away and approaching our solar system; dedicated here to Sharifa Saleh Al-Hajri." },
+    { id: "canopus", ar: "سهيل", en: "Canopus", constAr: "القاعدة", constEn: "Carina", dist: "310 ly", mag: "-0.74", cls: "A9II", temp: "7,350 K", x: -240, y: -130, r: 8.2, color: "#fff2dc", spikes: 4,
+      descAr: "ثاني ألمع نجمة في السماء ليلاً، عملاق ساطع يعتمد عليه الملاحون في تحديد الاتجاهات الجنوبية.",
+      descEn: "Second brightest star in the night sky, a luminous bright giant historically used for celestial navigation.",
+      factAr: "معلومة واقعية: تفوق لمعان الشمس بأكثر من 10,000 مرة ونصف قطرها يقارب 71 ضعف نصف قطر الشمس.",
+      factEn: "Real fact: Over 10,000 times more luminous than the Sun with roughly 71 solar radii." },
+    { id: "polaris", ar: "نجم القطب", en: "Polaris", constAr: "الدب الأصغر", constEn: "Ursa Minor", dist: "433 ly", mag: "1.98", cls: "F7Ib", temp: "6,015 K", x: 245, y: -175, r: 7.2, color: "#fff6d6", spikes: 4,
+      descAr: "نجم متغير قيفاوي يقع قرب القطب السماوي الشمالي، مما يجعله مرجعاً تاريخياً للملاحة.",
+      descEn: "Cepheid variable supergiant near the north celestial pole, serving as a classic northern guidepost.",
+      factAr: "معلومة واقعية: هو في الحقيقة نظام ثلاثي يتكون من نجم فوق عملاق أصفر ونجمين مرافقين أصغر.",
+      factEn: "Real fact: A triple star system anchored by a yellow supergiant and two smaller companions." },
+    { id: "vega", ar: "النسر الواقع", en: "Vega", constAr: "القيثارة", constEn: "Lyra", dist: "25.0 ly", mag: "0.03", cls: "A0V", temp: "9,602 K", x: 210, y: 120, r: 8.0, color: "#cbe5ff", spikes: 6,
+      descAr: "نجمة بيضاء مزرقة ساطعة وأحد أضلاع مثلث الصيف، وكانت أول نجمة تُصوّر فوتوغرافياً عام 1850.",
+      descEn: "Brilliant blue-white star of the Summer Triangle and the first star (other than the Sun) ever photographed in 1850.",
+      factAr: "معلومة واقعية: تدور حول نفسها بسرعة عالية جداً لدرجة أن خط استوائها منتفخ مقارنة بالقطبين.",
+      factEn: "Real fact: Spins so rapidly that its equator bulges noticeably relative to its poles." },
+    { id: "betelgeuse", ar: "منكب الجوزاء", en: "Betelgeuse", constAr: "الجبار", constEn: "Orion", dist: "548 ly", mag: "0.50", cls: "M1-M2Ia", temp: "3,600 K", x: -310, y: 150, r: 9.2, color: "#ff9d76", spikes: 4,
+      descAr: "عملاق أحمر فائق ضخم في كتف كوكبة الجبار، يتميز بلونه البرتقالي المحمر وتغيرات سطوعه.",
+      descEn: "Enormous red supergiant marking Orion's shoulder, famous for its warm orange-red hue and dramatic dimming episodes.",
+      factAr: "معلومة واقعية: لو وُضع مكان الشمس لابتلع مدار الأرض وربما مدار المشتري بحسب التقديرات.",
+      factEn: "Real fact: If placed at the Sun's center, its outer envelope would extend past Mars's orbit." },
+    { id: "rigel", ar: "رجل الجبار", en: "Rigel", constAr: "الجبار", constEn: "Orion", dist: "860 ly", mag: "0.13", cls: "B8Ia", temp: "12,100 K", x: -115, y: 215, r: 8.4, color: "#9ec7ff", spikes: 6,
+      descAr: "نجم أزرق فوق عملاق شديد السطوع يضيء سحباً غبارية قريبة في كوكبة الجبار.",
+      descEn: "Luminous blue-white supergiant illuminating nearby reflection nebulae in Orion.",
+      factAr: "معلومة واقعية: يبث طاقة تفوق الشمس بعشرات الآلاف من المرات رغم بُعده الكبير.",
+      factEn: "Real fact: Emits tens of thousands of times more bolometric power than the Sun." },
+    { id: "arcturus", ar: "السماك الرامح", en: "Arcturus", constAr: "العواء", constEn: "Boötes", dist: "36.7 ly", mag: "-0.05", cls: "K1.5III", temp: "4,286 K", x: 350, y: -35, r: 8.0, color: "#ffc285", spikes: 4,
+      descAr: "عملاق برتقالي ذهبي قريب، يُعد ألمع نجم في نصف الكرة السماوية الشمالي.",
+      descEn: "Golden-orange giant and the brightest star in the northern celestial hemisphere.",
+      factAr: "معلومة واقعية: يتحرك بسرعة عالية عبر مجرة درب التبانة مقارنة بجيرانه الشمسية.",
+      factEn: "Real fact: Has a relatively high proper motion across the Milky Way relative to nearby stars." },
+    { id: "altair", ar: "النسر الطائر", en: "Altair", constAr: "العقاب", constEn: "Aquila", dist: "16.7 ly", mag: "0.76", cls: "A7V", temp: "7,550 K", x: 110, y: -230, r: 7.4, color: "#e8f2ff", spikes: 4,
+      descAr: "نجمة قريبة سريعة الدوران تشكل مع الشعرى الشامية والنسر الواقع مثلث الصيف.",
+      descEn: "Fast-spinning nearby star forming the Summer Triangle alongside Vega and Deneb.",
+      factAr: "معلومة واقعية: تكمل دورة كاملة حول محورها في أقل من 10 ساعات تقريباً.",
+      factEn: "Real fact: Completes a full rotation in under 10 hours, flattening its shape." },
+    { id: "aldebaran", ar: "الدبران", en: "Aldebaran", constAr: "الثور", constEn: "Taurus", dist: "65.3 ly", mag: "0.86", cls: "K5III", temp: "3,910 K", x: -430, y: -35, r: 7.8, color: "#ffb17a", spikes: 4,
+      descAr: "عملاق برتقالي يبدو ضمن عنقود القلائص بصرياً لكنه أقرب بكثير إلى الأرض من العنقود.",
+      descEn: "Orange giant appearing along the Hyades line of sight, though actually much closer to Earth.",
+      factAr: "معلومة واقعية: استنفد الهيدروجين في قلبه وتضخم ليصل قطره إلى نحو 44 ضعف قطر الشمس.",
+      factEn: "Real fact: Having exhausted core hydrogen, it swelled to roughly 44 times the Sun's radius." },
+    { id: "antares", ar: "قلب العقرب", en: "Antares", constAr: "العقرب", constEn: "Scorpius", dist: "550 ly", mag: "1.09", cls: "M1.5Iab", temp: "3,660 K", x: 35, y: 270, r: 8.5, color: "#ff8c6b", spikes: 4,
+      descAr: "عملاق أحمر فائق ينافس منكب الجوزاء في الضخامة ويحمل مرافقاً أزرق ساخناً.",
+      descEn: "Red supergiant rivaling Betelgeuse in scale, paired with a hot blue companion star.",
+      factAr: "معلومة واقعية: تعني تسميته اللاتينية «منافس المريخ» بسبب تشابه لونه الأحمر مع الكوكب.",
+      factEn: "Real fact: Its name means 'rival of Mars' due to its ruby-orange color match." },
+    { id: "capella", ar: "العيوق", en: "Capella", constAr: "ممسك الأعنة", constEn: "Auriga", dist: "42.9 ly", mag: "0.08", cls: "G5III+G0III", temp: "4,970 K", x: -135, y: -265, r: 7.9, color: "#ffe7a8", spikes: 4,
+      descAr: "نظام رباعي النجوم يتكون من زوجين ثنائيين من العمالقة الصفراء والقزم الأحمر.",
+      descEn: "Quadruple star system comprising two pairs of yellow giants and faint red dwarfs.",
+      factAr: "معلومة واقعية: يُعد من ألمع النجوم الصفراء الشبيهة بالشمس في مرحلتها المتقدمة.",
+      factEn: "Real fact: Among the brightest evolved yellow-gold star systems in the sky." },
+    { id: "deneb", ar: "الذنب", en: "Deneb", constAr: "الدجاجة", constEn: "Cygnus", dist: "2,615 ly", mag: "1.25", cls: "A2Ia", temp: "8,525 K", x: 440, y: 155, r: 7.6, color: "#d6e9ff", spikes: 6,
+      descAr: "نجم أبيض فوق عملاق بالغ البعد والسطوع يمثل ذيل كوكبة الدجاجة.",
+      descEn: "Distant, extraordinarily luminous blue-white supergiant marking the tail of Cygnus.",
+      factAr: "معلومة واقعية: رغم بُعده الهائل يبقى من ألمع 20 نجماً في السماء بفضل قدرته الإشعاعية الضخمة.",
+      factEn: "Real fact: Despite its vast distance, immense luminosity keeps it among the top 20 brightest stars." },
+    { id: "spica", ar: "السماك الأعزل", en: "Spica", constAr: "العذراء", constEn: "Virgo", dist: "250 ly", mag: "0.97", cls: "B1III-IV", temp: "22,400 K", x: 310, y: 245, r: 7.2, color: "#9dc6ff", spikes: 6,
+      descAr: "نظام ثنائي قريب جداً لدرجة أن النجمين يشوهان شكل بعضهما البعض بفعل الجاذبية.",
+      descEn: "Close binary system so tight that tidal forces distort both hot blue stars into egg-like shapes.",
+      factAr: "معلومة واقعية: يقع قرب مسار الشمس الظاهري ولذلك تحجبه أحياناً القمر والكواكب.",
+      factEn: "Real fact: Lies near the ecliptic and undergoes occasional lunar and planetary occultations." },
+    { id: "fomalhaut", ar: "الفم السمكة", en: "Fomalhaut", constAr: "الحوت الجنوبي", constEn: "Piscis Austrinus", dist: "25.1 ly", mag: "1.16", cls: "A3V", temp: "8,590 K", x: -510, y: 95, r: 7.1, color: "#e3f0ff", spikes: 4,
+      descAr: "نجمة شابة بيضاء محاطة بحزام غباري واسع يشبه حزام كايبر في نظامنا الشمسي.",
+      descEn: "Young white A-type star encircled by a prominent debris disk analogous to the Kuiper belt.",
+      factAr: "معلومة واقعية: ساعدت أرصاد حزامها الغباري علماء الفلك على دراسة تشكل الكواكب.",
+      factEn: "Real fact: Its structured dust belt has served as a natural laboratory for planetary dynamics." }
+  ];
+
+  // Background field stars with generous spacing and subtle parallax
+  const fieldStars = [];
+  let seed = 4219;
+  function rand() {
+    seed = (seed * 1664525 + 1013904223) % 4294967296;
+    return seed / 4294967296;
+  }
+  for (let i = 0; i < 1400; i++) {
+    const angle = rand() * Math.PI * 2;
+    const dist = Math.pow(rand(), 0.62) * 920;
+    fieldStars.push({
+      x: Math.cos(angle) * dist * 1.25,
+      y: Math.sin(angle) * dist * 0.78,
+      r: 0.55 + rand() * 1.45,
+      alpha: 0.25 + rand() * 0.65,
+      phase: rand() * Math.PI * 2,
+      speed: 0.8 + rand() * 2.2,
+      color: rand() > 0.75 ? "#ffd9e4" : (rand() > 0.45 ? "#dcebff" : "#fff4e0")
+    });
+  }
+
+  let lang = "ar";
+  let selected = REAL_STARS[0];
+  let animEnabled = true;
+
+  // Smooth camera state (current + target)
+  let camX = 0, camY = 0, zoom = 1.0;
+  let targetCamX = 0, targetCamY = 0, targetZoom = 1.0;
+  let galaxyAngle = 0;
+
+  const canvas = document.getElementById("galaxyCanvas");
+  const ctx = canvas.getContext("2d");
+  const previewCanvas = document.getElementById("starPreviewCanvas");
+  const pctx = previewCanvas.getContext("2d");
+
+  function resizeCanvas() {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(300, Math.round(rect.width * dpr));
+    const h = Math.max(300, Math.round(rect.height * dpr));
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width = w;
+      canvas.height = h;
+    }
+  }
+
+  function worldToScreen(wx, wy) {
+    const cx = canvas.width / 2;
+    const cy = canvas.height / 2;
+    const cos = Math.cos(galaxyAngle), sin = Math.sin(galaxyAngle);
+    const rx = wx * cos - wy * sin;
+    const ry = wx * sin + wy * cos;
+    return {
+      x: cx + (rx - camX) * zoom,
+      y: cy + (ry - camY) * zoom
+    };
+  }
+
+  function screenToWorld(sx, sy) {
+    const cx = canvas.width / 2;
+    const cy = canvas.height / 2;
+    const rx = (sx - cx) / zoom + camX;
+    const ry = (sy - cy) / zoom + camY;
+    const cos = Math.cos(-galaxyAngle), sin = Math.sin(-galaxyAngle);
+    return {
+      x: rx * cos - ry * sin,
+      y: rx * sin + ry * cos
+    };
+  }
+
+  function setZoomAround(nextZoom, clientX, clientY) {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = canvas.width / (rect.width || 1);
+    const sx = (clientX - rect.left) * dpr;
+    const sy = (clientY - rect.top) * dpr;
+    const clamped = Math.max(0.45, Math.min(3.8, nextZoom));
+    const cx = canvas.width / 2;
+    const cy = canvas.height / 2;
+    const beforeX = (sx - cx) / targetZoom + targetCamX;
+    const beforeY = (sy - cy) / targetZoom + targetCamY;
+    targetZoom = clamped;
+    targetCamX = beforeX - (sx - cx) / targetZoom;
+    targetCamY = beforeY - (sy - cy) / targetZoom;
+  }
+
+  function focusStar(star, z = 1.45) {
+    selected = star;
+    const cos = Math.cos(galaxyAngle), sin = Math.sin(galaxyAngle);
+    targetCamX = star.x * cos - star.y * sin;
+    targetCamY = star.x * sin + star.y * cos;
+    targetZoom = z;
+    renderInspector();
+    highlightChip();
+  }
+
+  function renderInspector() {
+    const isAr = lang === "ar";
+    document.getElementById("inspName").textContent = isAr ? selected.ar : selected.en;
+    document.getElementById("inspSub").textContent = `${selected.en} · ${selected.ar}`;
+    document.getElementById("inspConst").textContent = isAr ? selected.constAr : selected.constEn;
+    document.getElementById("inspDist").textContent = selected.dist;
+    document.getElementById("inspMag").textContent = selected.mag;
+    document.getElementById("inspClass").textContent = selected.cls;
+    document.getElementById("inspTemp").textContent = selected.temp;
+    document.getElementById("inspDed").textContent = selected.isTarget ? (isAr ? "شريفة صالح الهاجري" : "Sharifa Saleh Al-Hajri") : "—";
+    document.getElementById("inspDesc").textContent = isAr ? selected.descAr : selected.descEn;
+    document.getElementById("inspFact").textContent = isAr ? selected.factAr : selected.factEn;
+  }
+
+  function drawStarPreview(time) {
+    const w = previewCanvas.width, h = previewCanvas.height;
+    pctx.clearRect(0, 0, w, h);
+    const bg = pctx.createRadialGradient(w * 0.5, h * 0.5, 4, w * 0.5, h * 0.5, w * 0.65);
+    bg.addColorStop(0, selected.color + "55");
+    bg.addColorStop(0.45, "rgba(130, 20, 58, 0.25)");
+    bg.addColorStop(1, "#050208");
+    pctx.fillStyle = bg;
+    pctx.fillRect(0, 0, w, h);
+
+    const pulse = 1 + Math.sin(time * 0.003) * 0.08;
+    const cx = w * 0.5, cy = h * 0.5;
+    const coreR = 26 * pulse;
+
+    const halo = pctx.createRadialGradient(cx, cy, coreR * 0.2, cx, cy, coreR * 3.1);
+    halo.addColorStop(0, "#ffffff");
+    halo.addColorStop(0.35, selected.color);
+    halo.addColorStop(1, "rgba(0,0,0,0)");
+    pctx.fillStyle = halo;
+    pctx.beginPath();
+    pctx.arc(cx, cy, coreR * 3.1, 0, Math.PI * 2);
+    pctx.fill();
+
+    pctx.strokeStyle = "rgba(255,245,235,0.65)";
+    pctx.lineWidth = 1.4;
+    for (let k = 0; k < selected.spikes; k++) {
+      const a = (k * Math.PI) / selected.spikes + time * 0.00015;
+      const len = coreR * 2.4;
+      pctx.beginPath();
+      pctx.moveTo(cx - Math.cos(a) * len, cy - Math.sin(a) * len);
+      pctx.lineTo(cx + Math.cos(a) * len, cy + Math.sin(a) * len);
+      pctx.stroke();
+    }
+  }
+
+  function drawFrame(time) {
+    resizeCanvas();
+    if (animEnabled) galaxyAngle += 0.00035;
+
+    camX += (targetCamX - camX) * 0.11;
+    camY += (targetCamY - camY) * 0.11;
+    zoom += (targetZoom - zoom) * 0.12;
+
+    const w = canvas.width, h = canvas.height;
+    ctx.clearRect(0, 0, w, h);
+
+    // Subtle soft nebula glow (no harsh spiral beads)
+    const neb = ctx.createRadialGradient(w * 0.5, h * 0.5, 20, w * 0.5, h * 0.5, Math.max(w, h) * 0.65);
+    neb.addColorStop(0, "rgba(182, 29, 70, 0.14)");
+    neb.addColorStop(0.5, "rgba(62, 14, 38, 0.08)");
+    neb.addColorStop(1, "rgba(4, 2, 5, 0)");
+    ctx.fillStyle = neb;
+    ctx.fillRect(0, 0, w, h);
+
+    // Field stars twinkling
+    for (let i = 0; i < fieldStars.length; i++) {
+      const fs = fieldStars[i];
+      const pt = worldToScreen(fs.x, fs.y);
+      if (pt.x < -10 || pt.x > w + 10 || pt.y < -10 || pt.y > h + 10) continue;
+      const tw = 0.55 + 0.45 * Math.sin(time * 0.002 * fs.speed + fs.phase);
+      ctx.globalAlpha = fs.alpha * tw;
+      ctx.fillStyle = fs.color;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, Math.max(0.6, fs.r * Math.sqrt(zoom)), 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // Named real stars with halo, spikes, and Arabic/English labels
+    for (const s of REAL_STARS) {
+      const pt = worldToScreen(s.x, s.y);
+      if (pt.x < -80 || pt.x > w + 80 || pt.y < -80 || pt.y > h + 80) continue;
+      const pulse = 1 + 0.12 * Math.sin(time * 0.003 + s.x);
+      const rad = Math.max(5, s.r * Math.pow(zoom, 0.55) * pulse);
+      const isSel = selected && selected.id === s.id;
+
+      const glow = ctx.createRadialGradient(pt.x, pt.y, rad * 0.15, pt.x, pt.y, rad * 3.4);
+      glow.addColorStop(0, "#ffffff");
+      glow.addColorStop(0.35, s.color);
+      glow.addColorStop(1, "rgba(0,0,0,0)");
+      ctx.fillStyle = glow;
+      ctx.beginPath();
+      ctx.arc(pt.x, pt.y, rad * 3.4, 0, Math.PI * 2);
+      ctx.fill();
+
+      if (isSel || s.isTarget) {
+        ctx.strokeStyle = isSel ? "#ffe5b4" : "rgba(227, 106, 136, 0.72)";
+        ctx.lineWidth = isSel ? 2.2 : 1.3;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, rad * 2.2 + Math.sin(time * 0.005) * 2.5, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = "#fff9f2";
+      ctx.font = `${isSel ? "600 " : ""}${Math.max(11, Math.round(12.5 * Math.min(1.25, Math.sqrt(zoom))))}px "IBM Plex Sans Arabic", sans-serif`;
+      ctx.textAlign = "center";
+      ctx.fillText(lang === "ar" ? s.ar : s.en, pt.x, pt.y + rad * 2.3 + 13);
+    }
+
+    document.getElementById("hudBadge").textContent =
+      `${Math.round(zoom * 100)}% · ${lang === "ar" ? "اسحب للتحريك، قرّب للتكبير، اضغط نجمة" : "Drag to pan, pinch/scroll to zoom, tap a star"}`;
+
+    drawStarPreview(time);
+    requestAnimationFrame(drawFrame);
+  }
+
+  // Pointer drag + tap hit detection
+  let dragging = false, moved = false, startX = 0, startY = 0, lastX = 0, lastY = 0;
+  canvas.addEventListener("pointerdown", e => {
+    dragging = true;
+    moved = false;
+    startX = lastX = e.clientX;
+    startY = lastY = e.clientY;
+    canvas.classList.add("dragging");
+  });
+  window.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    const dx = e.clientX - lastX;
+    const dy = e.clientY - lastY;
+    if (Math.hypot(e.clientX - startX, e.clientY - startY) > 6) moved = true;
+    const rect = canvas.getBoundingClientRect();
+    const dpr = canvas.width / (rect.width || 1);
+    targetCamX -= dx * dpr / targetZoom;
+    targetCamY -= dy * dpr / targetZoom;
+    lastX = e.clientX;
+    lastY = e.clientY;
+  });
+  window.addEventListener("pointerup", e => {
+    if (!dragging) return;
+    dragging = false;
+    canvas.classList.remove("dragging");
+    if (!moved) {
+      const rect = canvas.getBoundingClientRect();
+      const dpr = canvas.width / (rect.width || 1);
+      const sx = (e.clientX - rect.left) * dpr;
+      const sy = (e.clientY - rect.top) * dpr;
+      let best = null, bestDist = 36 * dpr;
+      for (const s of REAL_STARS) {
+        const pt = worldToScreen(s.x, s.y);
+        const d = Math.hypot(pt.x - sx, pt.y - sy);
+        if (d < bestDist) { bestDist = d; best = s; }
+      }
+      if (best) focusStar(best, Math.max(targetZoom, 1.35));
+    }
+  });
+
+  // Wheel zoom
+  canvas.addEventListener("wheel", e => {
+    e.preventDefault();
+    const factor = e.deltaY < 0 ? 1.18 : 0.84;
+    setZoomAround(targetZoom * factor, e.clientX, e.clientY);
+  }, { passive: false });
+
+  // Mobile pinch zoom
+  let pinchDist = 0;
+  canvas.addEventListener("touchstart", e => {
+    if (e.touches.length === 2) {
+      dragging = false;
+      pinchDist = Math.hypot(
+        e.touches[0].clientX - e.touches[1].clientX,
+        e.touches[0].clientY - e.touches[1].clientY
+      );
+    }
+  }, { passive: true });
+  canvas.addEventListener("touchmove", e => {
+    if (e.touches.length === 2 && pinchDist > 0) {
+      e.preventDefault();
+      const dist = Math.hypot(
+        e.touches[0].clientX - e.touches[1].clientX,
+        e.touches[0].clientY - e.touches[1].clientY
+      );
+      const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+      const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+      setZoomAround(targetZoom * (dist / pinchDist), midX, midY);
+      pinchDist = dist;
+    }
+  }, { passive: false });
+  canvas.addEventListener("touchend", () => { pinchDist = 0; });
+
+  // Buttons & keyboard shortcuts
+  document.getElementById("zoomInBtn").addEventListener("click", () => { targetZoom = Math.min(3.8, targetZoom * 1.25); });
+  document.getElementById("zoomOutBtn").addEventListener("click", () => { targetZoom = Math.max(0.45, targetZoom * 0.8); });
+  document.getElementById("locateSiriusBtn").addEventListener("click", () => focusStar(REAL_STARS[0], 1.55));
+  document.getElementById("hudCenterBtn").addEventListener("click", () => focusStar(REAL_STARS[0], 1.55));
+  document.getElementById("resetViewBtn").addEventListener("click", () => { targetCamX = 0; targetCamY = 0; targetZoom = 1.0; });
+  document.getElementById("toggleAnimBtn").addEventListener("click", () => { animEnabled = !animEnabled; });
+
+  window.addEventListener("keydown", e => {
+    if (!document.getElementById("view-observatory").classList.contains("active")) return;
+    if (document.activeElement === document.getElementById("starSearch")) return;
+    if (e.key === "+" || e.key === "=") targetZoom = Math.min(3.8, targetZoom * 1.2);
+    if (e.key === "-") targetZoom = Math.max(0.45, targetZoom * 0.83);
+    if (e.key === "0") { targetCamX = 0; targetCamY = 0; targetZoom = 1.0; }
+  });
+
+  // Quick chips & search
+  const chipRow = document.getElementById("quickStars");
+  function buildChips() {
+    chipRow.innerHTML = "";
+    REAL_STARS.slice(0, 8).forEach(s => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "chip" + (selected.id === s.id ? " active" : "");
+      b.dataset.id = s.id;
+      b.textContent = lang === "ar" ? s.ar : s.en;
+      b.addEventListener("click", () => focusStar(s, 1.45));
+      chipRow.appendChild(b);
+    });
+  }
+  function highlightChip() {
+    chipRow.querySelectorAll(".chip").forEach(c => c.classList.toggle("active", c.dataset.id === selected.id));
+  }
+
+  document.getElementById("starSearch").addEventListener("input", e => {
+    const q = e.target.value.trim().toLowerCase();
+    if (!q) return;
+    const found = REAL_STARS.find(s =>
+      s.ar.toLowerCase().includes(q) ||
+      s.en.toLowerCase().includes(q) ||
+      s.constAr.toLowerCase().includes(q) ||
+      s.constEn.toLowerCase().includes(q)
+    );
+    if (found) focusStar(found, 1.45);
+  });
+
+  // Navigation & language
+  document.querySelectorAll("[data-view]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-view]").forEach(b => b.classList.remove("active"));
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      btn.classList.add("active");
+      document.getElementById("view-" + btn.dataset.view).classList.add("active");
+      resizeCanvas();
+    });
+  });
+  document.getElementById("goObservatoryBtn").addEventListener("click", () => document.querySelector('[data-view="observatory"]').click());
+
+  function applyLang() {
+    const isAr = lang === "ar";
+    document.documentElement.lang = isAr ? "ar" : "en";
+    document.documentElement.dir = isAr ? "rtl" : "ltr";
+    document.getElementById("langBtn").textContent = isAr ? "EN" : "AR";
+    document.getElementById("brandTitle").textContent = isAr ? "نجمة شريفة" : "Sharifa's Star";
+    document.getElementById("tabDedication").textContent = isAr ? "الإهداء" : "Dedication";
+    document.getElementById("tabObservatory").textContent = isAr ? "المرصد" : "Observatory";
+    document.getElementById("tabCertificate").textContent = isAr ? "الشهادة" : "Certificate";
+    document.getElementById("eyebrowText").textContent = isAr ? "توثيق إهداء نجمي رسمي" : "Official Star Dedication Record";
+    document.getElementById("heroTitle").textContent = isAr ? "شريفة صالح الهاجري" : "Sharifa Saleh Al-Hajri";
+    document.getElementById("heroSubtitle").textContent = isAr
+      ? "إهداء من بدر الشمري — نجمة الشعرى اليمانية (Sirius) ضمن مرصد تفاعلي متحرك يضم نجوماً حقيقية متباعدة وخلفية مجرية حية."
+      : "Dedicated by Bader Al-Shammari — Sirius inside an animated interactive observatory with spaced real stars.";
+    document.getElementById("lblGiver").textContent = isAr ? "المُهدي" : "Dedicator";
+    document.getElementById("lblRecipient").textContent = isAr ? "المُهدى إليها" : "Recipient";
+    document.getElementById("lblStar").textContent = isAr ? "النجمة المرجعية" : "Reference Star";
+    document.getElementById("goObservatoryBtn").textContent = isAr ? "افتح المرصد التفاعلي" : "Open Interactive Observatory";
+    document.getElementById("starSearch").placeholder = isAr
+      ? "ابحث عن نجمة (الشعرى، سهيل، منكب الجوزاء، النسر، Vega)..."
+      : "Search stars (Sirius, Canopus, Betelgeuse, Vega)...";
+    document.getElementById("locateSiriusBtn").textContent = isAr ? "توجيه نحو الشعرى" : "Locate Sirius";
+    document.getElementById("toggleAnimBtn").textContent = isAr ? "إيقاف/تشغيل الحركة" : "Toggle Motion";
+    document.getElementById("resetViewBtn").textContent = isAr ? "إعادة الضبط" : "Reset View";
+    document.getElementById("previewTag").textContent = isAr ? "محاكاة طيفية وبصرية" : "Spectral & Optical Simulation";
+    document.getElementById("lblConst").textContent = isAr ? "الكوكبة" : "Constellation";
+    document.getElementById("lblDist").textContent = isAr ? "البعد" : "Distance";
+    document.getElementById("lblMag").textContent = isAr ? "القدر الظاهري" : "Apparent Mag";
+    document.getElementById("lblClass").textContent = isAr ? "الفئة الطيفية" : "Spectral Class";
+    document.getElementById("lblTemp").textContent = isAr ? "حرارة السطح" : "Surface Temp";
+    document.getElementById("lblDed").textContent = isAr ? "التخصيص" : "Dedicated To";
+    document.getElementById("certEyebrow").textContent = isAr ? "عقد إهداء نجمي رسمي داخل الموقع" : "In-Site Star Dedication Contract";
+    document.getElementById("certTitle").textContent = isAr ? "شهادة إهداء نجمة الشعرى اليمانية" : "Sirius Star Dedication Certificate";
+    document.getElementById("certDesc").textContent = isAr
+      ? "الطرف الأول: بدر الشمري — الطرف الثاني: شريفة صالح الهاجري. يُحفظ التوقيع محلياً على هذا المتصفح."
+      : "First Party: Bader Al-Shammari — Second Party: Sharifa Saleh Al-Hajri. Saved locally in this browser.";
+    document.getElementById("sig1Label").textContent = isAr ? "توقيع الطرف الأول — بدر الشمري" : "First Party Signature — Bader Al-Shammari";
+    document.getElementById("sig2Label").textContent = isAr ? "توقيع الطرف الثاني — شريفة صالح الهاجري" : "Second Party Signature — Sharifa Saleh Al-Hajri";
+    document.getElementById("saveNoteBtn").textContent = isAr ? "حفظ الملاحظة" : "Save Note";
+    buildChips();
+    renderInspector();
+  }
+
+  document.getElementById("langBtn").addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    applyLang();
+  });
+
+  // Signature pads
+  function setupPad(padId, key) {
+    const pad = document.getElementById(padId);
+    const pctx = pad.getContext("2d");
+    pctx.strokeStyle = "#f7e3c4";
+    pctx.lineWidth = 2.4;
+    pctx.lineCap = "round";
+    let drawing = false;
+    const pos = e => {
+      const r = pad.getBoundingClientRect();
+      return { x: (e.clientX - r.left) * (pad.width / r.width), y: (e.clientY - r.top) * (pad.height / r.height) };
+    };
+    pad.addEventListener("pointerdown", e => { drawing = true; const p = pos(e); pctx.beginPath(); pctx.moveTo(p.x, p.y); });
+    pad.addEventListener("pointermove", e => { if (!drawing) return; const p = pos(e); pctx.lineTo(p.x, p.y); pctx.stroke(); });
+    window.addEventListener("pointerup", () => { drawing = false; });
+    try {
+      const saved = localStorage.getItem(key);
+      if (saved) { const img = new Image(); img.onload = () => pctx.drawImage(img, 0, 0); img.src = saved; }
+    } catch (_) {}
+    return { pad, pctx };
+  }
+
+  const s1 = setupPad("sigPad1", "sharifa_sig_bader");
+  const s2 = setupPad("sigPad2", "sharifa_sig_sharifa");
+  const statusEl = document.getElementById("statusMsg");
+
+  document.getElementById("clearSig1").addEventListener("click", () => { s1.pctx.clearRect(0, 0, s1.pad.width, s1.pad.height); try { localStorage.removeItem("sharifa_sig_bader"); } catch (_) {} });
+  document.getElementById("clearSig2").addEventListener("click", () => { s2.pctx.clearRect(0, 0, s2.pad.width, s2.pad.height); try { localStorage.removeItem("sharifa_sig_sharifa"); } catch (_) {} });
+  document.getElementById("saveSig1").addEventListener("click", () => { try { localStorage.setItem("sharifa_sig_bader", s1.pad.toDataURL()); statusEl.textContent = lang === "ar" ? "تم حفظ توقيع بدر الشمري." : "Bader's signature saved."; } catch (_) {} });
+  document.getElementById("saveSig2").addEventListener("click", () => { try { localStorage.setItem("sharifa_sig_sharifa", s2.pad.toDataURL()); statusEl.textContent = lang === "ar" ? "تم حفظ توقيع شريفة صالح الهاجري." : "Sharifa's signature saved."; } catch (_) {} });
+
+  const noteEl = document.getElementById("contractNote");
+  try { noteEl.value = localStorage.getItem("sharifa_contract_note") || ""; } catch (_) {}
+  document.getElementById("saveNoteBtn").addEventListener("click", () => {
+    try { localStorage.setItem("sharifa_contract_note", noteEl.value); statusEl.textContent = lang === "ar" ? "تم حفظ الملاحظة." : "Note saved."; } catch (_) {}
+  });
+
+  applyLang();
+  requestAnimationFrame(drawFrame);
+})();
+</script>
+</body>
+</html>
